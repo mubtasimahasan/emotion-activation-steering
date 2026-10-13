@@ -1,0 +1,160 @@
+{
+ "happy": [
+  "furaha",
+  "mwenye furaha",
+  "furahi",
+  "kufurahi",
+  "bashasha",
+  "changamfu"
+ ],
+ "sad": [
+  "huzuni",
+  "mwenye huzuni",
+  "huzunika",
+  "sononeka",
+  "majonzi",
+  "mwenye majonzi"
+ ],
+ "afraid": [
+  "hofu",
+  "woga",
+  "mwoga",
+  "mwenye hofu",
+  "ogopa",
+  "kuogopa"
+ ],
+ "angry": [
+  "hasira",
+  "mwenye hasira",
+  "kasirika",
+  "ghadhabu",
+  "ghadhabika",
+  "hamaki"
+ ],
+ "calm": [
+  "utulivu",
+  "tulivu",
+  "mtulivu",
+  "tulia",
+  "kutulia",
+  "ametulia"
+ ],
+ "desperate": [
+  "kukata tamaa",
+  "kata tamaa",
+  "aliyekata tamaa",
+  "mwenye kukata tamaa",
+  "kukosa matumaini",
+  "mwenye kukosa matumaini"
+ ],
+ "hopeful": [
+  "matumaini",
+  "mwenye matumaini",
+  "tumaini",
+  "kutumaini",
+  "mwenye matarajio"
+ ],
+ "frustrated": [
+  "fadhaika",
+  "kufadhaika",
+  "mfadhaiko",
+  "mwenye kufadhaika",
+  "chukizwa",
+  "kuchanganyikiwa"
+ ],
+ "curious": [
+  "udadisi",
+  "mdadisi",
+  "dadisi",
+  "mwenye udadisi",
+  "hamu ya kujua",
+  "mwenye hamu ya kujua"
+ ],
+ "proud": [
+  "fahari",
+  "mwenye fahari",
+  "jivunia",
+  "kujivunia",
+  "majivuno",
+  "mwenye majivuno"
+ ],
+ "guilty": [
+  "hatia",
+  "mwenye hatia",
+  "kujiona mwenye hatia",
+  "kujihisi mwenye hatia",
+  "majuto",
+  "kujuta"
+ ],
+ "surprised": [
+  "mshangao",
+  "shangaa",
+  "kushangaa",
+  "mwenye mshangao",
+  "staajabu",
+  "kustaajabu"
+ ],
+ "loving": [
+  "upendo",
+  "mapenzi",
+  "penda",
+  "kupenda",
+  "mwenye upendo",
+  "mwenye mapenzi"
+ ],
+ "hostile": [
+  "uadui",
+  "mwenye uadui",
+  "uhasama",
+  "mwenye uhasama",
+  "chuki",
+  "mwenye chuki"
+ ],
+ "nervous": [
+  "wasiwasi",
+  "mwenye wasiwasi",
+  "hofu",
+  "mwenye hofu",
+  "hangaika",
+  "kuhangaika"
+ ],
+ "confident": [
+  "kujiamini",
+  "jiamini",
+  "mwenye kujiamini",
+  "ujasiri",
+  "jasiri",
+  "mwenye uhakika"
+ ],
+ "brooding": [
+  "tafakuri",
+  "kutafakari",
+  "mwenye tafakuri",
+  "mwenye mawazo mengi",
+  "kuwaza sana",
+  "mwenye mawazo mazito"
+ ],
+ "enthusiastic": [
+  "shauku",
+  "mwenye shauku",
+  "hamasa",
+  "mwenye hamasa",
+  "changamka",
+  "changamfu"
+ ],
+ "reflective": [
+  "tafakari",
+  "tafakuri",
+  "kutafakari",
+  "mwenye tafakuri",
+  "mwenye kutafakari"
+ ],
+ "gloomy": [
+  "huzuni",
+  "mwenye huzuni",
+  "majonzi",
+  "mwenye majonzi",
+  "sononeka",
+  "mnyonge"
+ ]
+}

@@ -1,0 +1,90 @@
+{
+ "meta": {
+  "translator": "google/gemma-4-31B-it",
+  "decoding": "greedy",
+  "note": "machine translation; no human check",
+  "source": "templates written for A2"
+ },
+ "pairs": [
+  [
+   12,
+   4
+  ],
+  [
+   15,
+   3
+  ],
+  [
+   18,
+   6
+  ],
+  [
+   20,
+   5
+  ],
+  [
+   24,
+   4
+  ],
+  [
+   27,
+   3
+  ],
+  [
+   30,
+   6
+  ],
+  [
+   32,
+   8
+  ],
+  [
+   36,
+   4
+  ],
+  [
+   40,
+   5
+  ],
+  [
+   42,
+   7
+  ],
+  [
+   48,
+   6
+  ]
+ ],
+ "templates": {
+  "en": {
+   "add": "Mina has {a} apples and gets {b} more. How many apples does she have now? Answer with a number only.",
+   "sub": "Mina has {a} apples and gives away {b}. How many apples does she have now? Answer with a number only.",
+   "mul": "There are {a} baskets with {b} apples in each. How many apples are there in total? Answer with a number only.",
+   "div": "Mina shares {a} apples equally among {b} friends. How many apples does each friend get? Answer with a number only."
+  },
+  "es": {
+   "add": "Mina tiene {a} manzanas y recibe {b} más. ¿Cuántas manzanas tiene ahora? Responde solo con el número.",
+   "sub": "Mina tiene {a} manzanas y regala {b}. ¿Cuántas manzanas tiene ahora? Responde solo con el número.",
+   "mul": "Hay {a} canastas con {b} manzanas en cada una. ¿Cuántas manzanas hay en total? Responde solo con el número.",
+   "div": "Mina reparte {a} manzanas en partes iguales entre {b} amigos. ¿Cuántas manzanas recibe cada amigo? Responde solo con el número."
+  },
+  "hi": {
+   "add": "मीना के पास {a} सेब हैं और उसे {b} सेब और मिल जाते हैं। अब उसके पास कुल कितने सेब हैं? उत्तर में केवल संख्या लिखें।",
+   "sub": "मीना के पास {a} सेब हैं और वह उनमें से {b} दे देती है। अब उसके पास कितने सेब बचे हैं? उत्तर में केवल संख्या लिखें।",
+   "mul": "{a} टोकरियाँ हैं और हर टोकरी में {b} सेब हैं। कुल कितने सेब हैं? उत्तर केवल एक संख्या में दें।",
+   "div": "मीना {a} सेबों को {b} दोस्तों के बीच बराबर बांटती है। प्रत्येक दोस्त को कितने सेब मिलते हैं? उत्तर केवल एक संख्या में दें।"
+  },
+  "bn": {
+   "add": "মিনার {a}টি আপেল ছিল এবং সে আরও {b}টি আপেল পেল। এখন তার কাছে মোট কতটি আপেল আছে? উত্তরটি শুধুমাত্র সংখ্যায় লিখুন।",
+   "sub": "মিনার কাছে {a}টি আপেল ছিল এবং সে {b}টি দিয়ে দিল। এখন তার কাছে কয়টি আপেল আছে? উত্তরটি শুধুমাত্র সংখ্যায় লিখুন।",
+   "mul": "{a}টি ঝুড়ি আছে এবং প্রতিটিতে {b}টি করে আপেল আছে। মোট কতটি আপেল আছে? শুধুমাত্র সংখ্যায় উত্তর দিন।",
+   "div": "মিনা {a}টি আপেল {b}জন বন্ধুর মধ্যে সমানভাবে ভাগ করে দিল। প্রত্যেক বন্ধু কতটি করে আপেল পেল? উত্তরটি শুধুমাত্র সংখ্যায় লিখুন।"
+  },
+  "zh": {
+   "add": "Mina 有 {a} 个苹果，又得到了 {b} 个。她现在一共有多少个苹果？请仅用数字回答。",
+   "sub": "Mina 有 {a} 个苹果，给了别人 {b} 个。她现在还剩多少个苹果？请仅用数字回答。",
+   "mul": "有 {a} 个篮子，每个篮子里有 {b} 个苹果。总共有多少个苹果？请仅用数字回答。",
+   "div": "Mina 将 {a} 个苹果平均分给 {b} 个朋友。每个朋友分到几个苹果？请仅用数字回答。"
+  }
+ }
+}

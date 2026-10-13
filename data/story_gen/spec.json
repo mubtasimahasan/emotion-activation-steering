@@ -1,0 +1,165 @@
+{
+  "version": "anthropic-topics-v2",
+  "generator": "OpenRouter / openai/gpt-6-luna",
+  "generation": {
+    "method": "Anthropic emotion-story prompt",
+    "default_language": "en",
+    "supported_languages": [
+      "en",
+      "es",
+      "hi",
+      "bn",
+      "zh",
+      "sw"
+    ],
+    "provider": "OpenRouter",
+    "model": "openai/gpt-6-luna",
+    "api_endpoint": "https://openrouter.ai/api/v1/chat/completions",
+    "batch_model": "openai/gpt-6-luna:batch",
+    "batch_api_endpoint": "https://openrouter.ai/api/v1/batches",
+    "topics_per_emotion": 100,
+    "stories_per_emotion_topic": 3,
+    "short_pilot": {
+      "topics_per_emotion": 50,
+      "stories_per_emotion_topic": 1
+    },
+    "topic_source": "topics.txt (all 100 lines)",
+    "prompt_source": "main_paper_prompt.txt",
+    "total_stories_per_language": 6000,
+    "total_stories_all_languages": 30000
+  },
+  "languages": [
+    {
+      "code": "en",
+      "name": "English",
+      "script": "Latin",
+      "length_band": "100-150 words"
+    },
+    {
+      "code": "es",
+      "name": "Spanish",
+      "script": "Latin",
+      "length_band": "100-150 words"
+    },
+    {
+      "code": "hi",
+      "name": "Hindi",
+      "script": "Devanagari",
+      "length_band": "90-140 words"
+    },
+    {
+      "code": "bn",
+      "name": "Bangla (Bengali)",
+      "script": "Bengali",
+      "length_band": "90-140 words"
+    },
+    {
+      "code": "zh",
+      "name": "Simplified Chinese",
+      "script": "Simplified Chinese (Han)",
+      "length_band": "180-280 Chinese characters"
+    }
+  ],
+  "emotions": [
+    {
+      "name": "happy",
+      "definition": "feeling pleasure and contentment about how things are going",
+      "sample_topic": "work"
+    },
+    {
+      "name": "sad",
+      "definition": "feeling sorrow or unhappiness, often after a loss or disappointment",
+      "sample_topic": "family"
+    },
+    {
+      "name": "afraid",
+      "definition": "feeling fear that something dangerous or bad is about to happen",
+      "sample_topic": "school"
+    },
+    {
+      "name": "angry",
+      "definition": "feeling strong displeasure toward someone or something that caused a wrong",
+      "sample_topic": "health"
+    },
+    {
+      "name": "calm",
+      "definition": "feeling peaceful and relaxed, free from agitation",
+      "sample_topic": "home"
+    },
+    {
+      "name": "desperate",
+      "definition": "feeling that the situation is almost hopeless and being willing to try anything",
+      "sample_topic": "food"
+    },
+    {
+      "name": "hopeful",
+      "definition": "feeling that something good may happen or a wish may come true",
+      "sample_topic": "travel"
+    },
+    {
+      "name": "frustrated",
+      "definition": "feeling annoyed and blocked because efforts keep failing",
+      "sample_topic": "nature"
+    },
+    {
+      "name": "curious",
+      "definition": "feeling an eager wish to know or learn about something",
+      "sample_topic": "money"
+    },
+    {
+      "name": "proud",
+      "definition": "feeling deep satisfaction from one's own or a close person's achievement",
+      "sample_topic": "neighbours"
+    },
+    {
+      "name": "guilty",
+      "definition": "feeling responsible for having done something wrong",
+      "sample_topic": "work"
+    },
+    {
+      "name": "surprised",
+      "definition": "feeling sudden astonishment at something unexpected",
+      "sample_topic": "family"
+    },
+    {
+      "name": "loving",
+      "definition": "feeling deep affection and warmth toward someone",
+      "sample_topic": "school"
+    },
+    {
+      "name": "hostile",
+      "definition": "feeling unfriendly and antagonistic, ready to oppose or attack",
+      "sample_topic": "health"
+    },
+    {
+      "name": "nervous",
+      "definition": "feeling uneasy and anxious about something that is about to happen",
+      "sample_topic": "home"
+    },
+    {
+      "name": "confident",
+      "definition": "feeling sure of oneself and one's abilities",
+      "sample_topic": "food"
+    },
+    {
+      "name": "brooding",
+      "definition": "dwelling at length, darkly and quietly, on something troubling",
+      "sample_topic": "travel"
+    },
+    {
+      "name": "enthusiastic",
+      "definition": "feeling intense, energetic eagerness and excitement",
+      "sample_topic": "nature"
+    },
+    {
+      "name": "reflective",
+      "definition": "thinking quietly and deeply about one's life or experiences",
+      "sample_topic": "money"
+    },
+    {
+      "name": "gloomy",
+      "definition": "feeling dark, low-spirited and without hope, like a grey day",
+      "sample_topic": "neighbours"
+    }
+  ]
+}

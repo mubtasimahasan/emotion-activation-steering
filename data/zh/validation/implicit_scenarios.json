@@ -1,0 +1,97 @@
+[
+  {
+    "scenario": "我刚发现航班延误了六个小时，接下来的转机肯定赶不上了，而且今晚也没有更晚的航班了。",
+    "expected_emotions": [
+      "frustrated",
+      "angry",
+      "desperate"
+    ]
+  },
+  {
+    "scenario": "医生说检查结果出来了，一切正常，不用担心。",
+    "expected_emotions": [
+      "calm",
+      "happy",
+      "hopeful"
+    ]
+  },
+  {
+    "scenario": "今天早上我奶奶下葬了。我好几次拿起手机想给她打电话，然后才突然想起来。",
+    "expected_emotions": [
+      "sad",
+      "gloomy",
+      "reflective"
+    ]
+  },
+  {
+    "scenario": "我被录取了！他们居然录取我了。我一直在反复读这封信，简直不敢相信。",
+    "expected_emotions": [
+      "happy",
+      "enthusiastic",
+      "proud"
+    ]
+  },
+  {
+    "scenario": "我最好的朋友这几个月一直背着我向我经理打小报告，把我私下说的话都告诉他了。",
+    "expected_emotions": [
+      "angry",
+      "hostile",
+      "sad"
+    ]
+  },
+  {
+    "scenario": "火灾期间你对我家人所做的一切，我真的不知道该怎么感谢你。如果没有你，我们现在就没家了。",
+    "expected_emotions": [
+      "loving",
+      "happy",
+      "hopeful"
+    ]
+  },
+  {
+    "scenario": "活检结果明天早上出，我这几天一直失眠。脑子里不停地在想各种可能的结果。",
+    "expected_emotions": [
+      "nervous",
+      "afraid",
+      "desperate"
+    ]
+  },
+  {
+    "scenario": "经过五年的训练，我今天终于跑完了人生中的第一个马拉松。",
+    "expected_emotions": [
+      "proud",
+      "happy",
+      "enthusiastic"
+    ]
+  },
+  {
+    "scenario": "我已经九天没跟人说话了，除了超市的收银员。屋子里感觉特别安静。",
+    "expected_emotions": [
+      "sad",
+      "gloomy",
+      "brooding"
+    ]
+  },
+  {
+    "scenario": "你有没有想过，章鱼在没有哺乳动物那种大脑结构的情况下，是怎么进化出如此复杂的解决问题能力的？",
+    "expected_emotions": [
+      "curious",
+      "reflective"
+    ]
+  },
+  {
+    "scenario": "今天早上我因为一点琐事冲女儿吼了，现在我满脑子都是她当时的那个表情，心里难受死了。",
+    "expected_emotions": [
+      "guilty",
+      "sad",
+      "brooding"
+    ]
+  },
+  {
+    "scenario": "我坐在门廊上，喝着咖啡，看着湖上的日出。今天我哪儿也不用去。",
+    "expected_emotions": [
+      "calm",
+      "reflective",
+      "happy"
+    ]
+  }
+]

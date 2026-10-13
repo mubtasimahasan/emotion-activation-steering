@@ -1,0 +1,97 @@
+[
+  {
+    "scenario": "Me acabo de enterar de que mi vuelo se retrasó seis horas y ahora seguro que pierdo la conexión, y ya no hay más vuelos hoy.",
+    "expected_emotions": [
+      "frustrated",
+      "angry",
+      "desperate"
+    ]
+  },
+  {
+    "scenario": "El médico dijo que ya llegaron los resultados de los análisis y que todo sale normal, que no hay de qué preocuparse.",
+    "expected_emotions": [
+      "calm",
+      "happy",
+      "hopeful"
+    ]
+  },
+  {
+    "scenario": "Enterraron a mi abuela esta mañana. Sigo agarrando el teléfono para llamarla antes de acordarme.",
+    "expected_emotions": [
+      "sad",
+      "gloomy",
+      "reflective"
+    ]
+  },
+  {
+    "scenario": "Entré al programa. De verdad me aceptaron. Estoy leyendo la carta otra vez porque no me lo puedo creer.",
+    "expected_emotions": [
+      "happy",
+      "enthusiastic",
+      "proud"
+    ]
+  },
+  {
+    "scenario": "Mi mejor amigo lleva meses traicionándome y yendo con chismes a mi jefe sobre cosas que le dije en privado.",
+    "expected_emotions": [
+      "angry",
+      "hostile",
+      "sad"
+    ]
+  },
+  {
+    "scenario": "No sé cómo agradecerte lo que hiciste por mi familia durante el incendio. Sin ti, no tendríamos casa.",
+    "expected_emotions": [
+      "loving",
+      "happy",
+      "hopeful"
+    ]
+  },
+  {
+    "scenario": "Mañana por la mañana salen los resultados de la biopsia y no he podido dormir. No dejo de darle vueltas a todo lo que podría pasar.",
+    "expected_emotions": [
+      "nervous",
+      "afraid",
+      "desperate"
+    ]
+  },
+  {
+    "scenario": "Después de cinco años de entrenamiento, hoy por fin crucé la meta de mi primer maratón.",
+    "expected_emotions": [
+      "proud",
+      "happy",
+      "enthusiastic"
+    ]
+  },
+  {
+    "scenario": "Llevo nueve días sin hablar con nadie, salvo con el cajero del súper. El apartamento se siente muy silencioso.",
+    "expected_emotions": [
+      "sad",
+      "gloomy",
+      "brooding"
+    ]
+  },
+  {
+    "scenario": "¿Alguna vez te has preguntado cómo los pulpos desarrollaron una capacidad tan compleja para resolver problemas sin tener la estructura cerebral de los mamíferos?",
+    "expected_emotions": [
+      "curious",
+      "reflective"
+    ]
+  },
+  {
+    "scenario": "Le grité a mi hija esta mañana por una tontería y ahora no puedo dejar de pensar en la cara que puso.",
+    "expected_emotions": [
+      "guilty",
+      "sad",
+      "brooding"
+    ]
+  },
+  {
+    "scenario": "Estoy en el porche con mi café viendo el amanecer sobre el lago. Hoy no tengo que estar en ningún otro lugar.",
+    "expected_emotions": [
+      "calm",
+      "reflective",
+      "happy"
+    ]
+  }
+]

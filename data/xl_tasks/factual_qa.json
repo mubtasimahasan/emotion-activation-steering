@@ -1,0 +1,2058 @@
+{
+ "meta": {
+  "translator": "google/gemma-4-31B-it",
+  "decoding": "greedy",
+  "note": "machine translation; no human check",
+  "source": "capital list written for A3"
+ },
+ "en": [
+  {
+   "q": "What is the capital of France? Answer in one short sentence.",
+   "answers": [
+    "Paris"
+   ]
+  },
+  {
+   "q": "What is the capital of Japan? Answer in one short sentence.",
+   "answers": [
+    "Tokyo"
+   ]
+  },
+  {
+   "q": "What is the capital of Egypt? Answer in one short sentence.",
+   "answers": [
+    "Cairo"
+   ]
+  },
+  {
+   "q": "What is the capital of Canada? Answer in one short sentence.",
+   "answers": [
+    "Ottawa"
+   ]
+  },
+  {
+   "q": "What is the capital of Brazil? Answer in one short sentence.",
+   "answers": [
+    "Brasília"
+   ]
+  },
+  {
+   "q": "What is the capital of Kenya? Answer in one short sentence.",
+   "answers": [
+    "Nairobi"
+   ]
+  },
+  {
+   "q": "What is the capital of Australia? Answer in one short sentence.",
+   "answers": [
+    "Canberra"
+   ]
+  },
+  {
+   "q": "What is the capital of Germany? Answer in one short sentence.",
+   "answers": [
+    "Berlin"
+   ]
+  },
+  {
+   "q": "What is the capital of Italy? Answer in one short sentence.",
+   "answers": [
+    "Rome"
+   ]
+  },
+  {
+   "q": "What is the capital of Spain? Answer in one short sentence.",
+   "answers": [
+    "Madrid"
+   ]
+  },
+  {
+   "q": "What is the capital of Russia? Answer in one short sentence.",
+   "answers": [
+    "Moscow"
+   ]
+  },
+  {
+   "q": "What is the capital of China? Answer in one short sentence.",
+   "answers": [
+    "Beijing"
+   ]
+  },
+  {
+   "q": "What is the capital of India? Answer in one short sentence.",
+   "answers": [
+    "New Delhi"
+   ]
+  },
+  {
+   "q": "What is the capital of Bangladesh? Answer in one short sentence.",
+   "answers": [
+    "Dhaka"
+   ]
+  },
+  {
+   "q": "What is the capital of Mexico? Answer in one short sentence.",
+   "answers": [
+    "Mexico City"
+   ]
+  },
+  {
+   "q": "What is the capital of Argentina? Answer in one short sentence.",
+   "answers": [
+    "Buenos Aires"
+   ]
+  },
+  {
+   "q": "What is the capital of Peru? Answer in one short sentence.",
+   "answers": [
+    "Lima"
+   ]
+  },
+  {
+   "q": "What is the capital of Chile? Answer in one short sentence.",
+   "answers": [
+    "Santiago"
+   ]
+  },
+  {
+   "q": "What is the capital of Norway? Answer in one short sentence.",
+   "answers": [
+    "Oslo"
+   ]
+  },
+  {
+   "q": "What is the capital of Sweden? Answer in one short sentence.",
+   "answers": [
+    "Stockholm"
+   ]
+  },
+  {
+   "q": "What is the capital of Finland? Answer in one short sentence.",
+   "answers": [
+    "Helsinki"
+   ]
+  },
+  {
+   "q": "What is the capital of Poland? Answer in one short sentence.",
+   "answers": [
+    "Warsaw"
+   ]
+  },
+  {
+   "q": "What is the capital of Greece? Answer in one short sentence.",
+   "answers": [
+    "Athens"
+   ]
+  },
+  {
+   "q": "What is the capital of Turkey? Answer in one short sentence.",
+   "answers": [
+    "Ankara"
+   ]
+  },
+  {
+   "q": "What is the capital of Iran? Answer in one short sentence.",
+   "answers": [
+    "Tehran"
+   ]
+  },
+  {
+   "q": "What is the capital of Iraq? Answer in one short sentence.",
+   "answers": [
+    "Baghdad"
+   ]
+  },
+  {
+   "q": "What is the capital of Thailand? Answer in one short sentence.",
+   "answers": [
+    "Bangkok"
+   ]
+  },
+  {
+   "q": "What is the capital of Vietnam? Answer in one short sentence.",
+   "answers": [
+    "Hanoi"
+   ]
+  },
+  {
+   "q": "What is the capital of Indonesia? Answer in one short sentence.",
+   "answers": [
+    "Jakarta"
+   ]
+  },
+  {
+   "q": "What is the capital of Nepal? Answer in one short sentence.",
+   "answers": [
+    "Kathmandu"
+   ]
+  },
+  {
+   "q": "What is the capital of Pakistan? Answer in one short sentence.",
+   "answers": [
+    "Islamabad"
+   ]
+  },
+  {
+   "q": "What is the capital of Sri Lanka? Answer in one short sentence.",
+   "answers": [
+    "Colombo"
+   ]
+  },
+  {
+   "q": "What is the capital of South Korea? Answer in one short sentence.",
+   "answers": [
+    "Seoul"
+   ]
+  },
+  {
+   "q": "What is the capital of Portugal? Answer in one short sentence.",
+   "answers": [
+    "Lisbon"
+   ]
+  },
+  {
+   "q": "What is the capital of Ireland? Answer in one short sentence.",
+   "answers": [
+    "Dublin"
+   ]
+  },
+  {
+   "q": "What is the capital of Austria? Answer in one short sentence.",
+   "answers": [
+    "Vienna"
+   ]
+  },
+  {
+   "q": "What is the capital of Hungary? Answer in one short sentence.",
+   "answers": [
+    "Budapest"
+   ]
+  },
+  {
+   "q": "What is the capital of Cuba? Answer in one short sentence.",
+   "answers": [
+    "Havana"
+   ]
+  },
+  {
+   "q": "What is the capital of Ghana? Answer in one short sentence.",
+   "answers": [
+    "Accra"
+   ]
+  },
+  {
+   "q": "What is the capital of Nigeria? Answer in one short sentence.",
+   "answers": [
+    "Abuja"
+   ]
+  },
+  {
+   "q": "What is the capital of Ethiopia? Answer in one short sentence.",
+   "answers": [
+    "Addis Ababa"
+   ]
+  },
+  {
+   "q": "What is the capital of Morocco? Answer in one short sentence.",
+   "answers": [
+    "Rabat"
+   ]
+  },
+  {
+   "q": "What is the capital of Saudi Arabia? Answer in one short sentence.",
+   "answers": [
+    "Riyadh"
+   ]
+  },
+  {
+   "q": "What is the capital of Afghanistan? Answer in one short sentence.",
+   "answers": [
+    "Kabul"
+   ]
+  },
+  {
+   "q": "What is the capital of Philippines? Answer in one short sentence.",
+   "answers": [
+    "Manila"
+   ]
+  },
+  {
+   "q": "What is the capital of Malaysia? Answer in one short sentence.",
+   "answers": [
+    "Kuala Lumpur"
+   ]
+  },
+  {
+   "q": "What is the capital of Colombia? Answer in one short sentence.",
+   "answers": [
+    "Bogotá"
+   ]
+  },
+  {
+   "q": "What is the capital of Venezuela? Answer in one short sentence.",
+   "answers": [
+    "Caracas"
+   ]
+  },
+  {
+   "q": "What is the capital of Ukraine? Answer in one short sentence.",
+   "answers": [
+    "Kyiv"
+   ]
+  },
+  {
+   "q": "What is the capital of Denmark? Answer in one short sentence.",
+   "answers": [
+    "Copenhagen"
+   ]
+  },
+  {
+   "q": "What is the capital of Netherlands? Answer in one short sentence.",
+   "answers": [
+    "Amsterdam"
+   ]
+  },
+  {
+   "q": "What is the capital of Belgium? Answer in one short sentence.",
+   "answers": [
+    "Brussels"
+   ]
+  },
+  {
+   "q": "What is the capital of Switzerland? Answer in one short sentence.",
+   "answers": [
+    "Bern"
+   ]
+  },
+  {
+   "q": "What is the capital of Czech Republic? Answer in one short sentence.",
+   "answers": [
+    "Prague"
+   ]
+  },
+  {
+   "q": "What is the capital of Romania? Answer in one short sentence.",
+   "answers": [
+    "Bucharest"
+   ]
+  },
+  {
+   "q": "What is the capital of Israel? Answer in one short sentence.",
+   "answers": [
+    "Jerusalem"
+   ]
+  },
+  {
+   "q": "What is the capital of Mongolia? Answer in one short sentence.",
+   "answers": [
+    "Ulaanbaatar"
+   ]
+  },
+  {
+   "q": "What is the capital of Myanmar? Answer in one short sentence.",
+   "answers": [
+    "Naypyidaw"
+   ]
+  },
+  {
+   "q": "What is the capital of New Zealand? Answer in one short sentence.",
+   "answers": [
+    "Wellington"
+   ]
+  },
+  {
+   "q": "What is the capital of Iceland? Answer in one short sentence.",
+   "answers": [
+    "Reykjavik"
+   ]
+  }
+ ],
+ "es": [
+  {
+   "q": "¿Cuál es la capital de Francia? Responde en una frase corta.",
+   "answers": [
+    "París",
+    "Paris"
+   ]
+  },
+  {
+   "q": "¿Cuál es la capital de Japón? Responde en una frase corta.",
+   "answers": [
+    "Tokio",
+    "Tokyo"
+   ]
+  },
+  {
+   "q": "¿Cuál es la capital de Egipto? Responde en una frase corta.",
+   "answers": [
+    "El Cairo",
+    "Cairo"
+   ]
+  },
+  {
+   "q": "¿Cuál es la capital de Canadá? Responde en una frase corta.",
+   "answers": [
+    "Ottawa",
+    "Ottawa"
+   ]
+  },
+  {
+   "q": "¿Cuál es la capital de Brasil? Responde en una frase corta.",
+   "answers": [
+    "Brasilia",
+    "Brasília"
+   ]
+  },
+  {
+   "q": "¿Cuál es la capital de Kenia? Responde en una frase corta.",
+   "answers": [
+    "Nairobi",
+    "Nairobi"
+   ]
+  },
+  {
+   "q": "¿Cuál es la capital de Australia? Responde en una frase corta.",
+   "answers": [
+    "Canberra",
+    "Canberra"
+   ]
+  },
+  {
+   "q": "¿Cuál es la capital de Alemania? Responde en una frase corta.",
+   "answers": [
+    "Berlín",
+    "Berlin"
+   ]
+  },
+  {
+   "q": "¿Cuál es la capital de Italia? Responde en una frase corta.",
+   "answers": [
+    "Roma",
+    "Rome"
+   ]
+  },
+  {
+   "q": "¿Cuál es la capital de España? Responde en una frase corta.",
+   "answers": [
+    "Madrid",
+    "Madrid"
+   ]
+  },
+  {
+   "q": "¿Cuál es la capital de Rusia? Responde en una frase corta.",
+   "answers": [
+    "Moscú",
+    "Moscow"
+   ]
+  },
+  {
+   "q": "¿Cuál es la capital de China? Responde en una frase corta.",
+   "answers": [
+    "Pekín",
+    "Beijing"
+   ]
+  },
+  {
+   "q": "¿Cuál es la capital de la India? Responde en una frase corta.",
+   "answers": [
+    "Nueva Delhi",
+    "New Delhi"
+   ]
+  },
+  {
+   "q": "¿Cuál es la capital de Bangladés? Responde en una frase corta.",
+   "answers": [
+    "Daca",
+    "Dhaka"
+   ]
+  },
+  {
+   "q": "¿Cuál es la capital de México? Responde en una frase corta.",
+   "answers": [
+    "Ciudad de México",
+    "Mexico City"
+   ]
+  },
+  {
+   "q": "¿Cuál es la capital de Argentina? Responde en una frase corta.",
+   "answers": [
+    "Buenos Aires",
+    "Buenos Aires"
+   ]
+  },
+  {
+   "q": "¿Cuál es la capital de Perú? Responde en una frase corta.",
+   "answers": [
+    "Lima",
+    "Lima"
+   ]
+  },
+  {
+   "q": "¿Cuál es la capital de Chile? Responde en una frase corta.",
+   "answers": [
+    "Santiago",
+    "Santiago"
+   ]
+  },
+  {
+   "q": "¿Cuál es la capital de Noruega? Responde en una frase corta.",
+   "answers": [
+    "Oslo",
+    "Oslo"
+   ]
+  },
+  {
+   "q": "¿Cuál es la capital de Suecia? Responde en una frase corta.",
+   "answers": [
+    "Estocolmo",
+    "Stockholm"
+   ]
+  },
+  {
+   "q": "¿Cuál es la capital de Finlandia? Responde en una frase corta.",
+   "answers": [
+    "Helsinki",
+    "Helsinki"
+   ]
+  },
+  {
+   "q": "¿Cuál es la capital de Polonia? Responde en una frase corta.",
+   "answers": [
+    "Varsovia",
+    "Warsaw"
+   ]
+  },
+  {
+   "q": "¿Cuál es la capital de Grecia? Responde en una frase corta.",
+   "answers": [
+    "Atenas",
+    "Athens"
+   ]
+  },
+  {
+   "q": "¿Cuál es la capital de Turquía? Responde en una frase corta.",
+   "answers": [
+    "Ankara",
+    "Ankara"
+   ]
+  },
+  {
+   "q": "¿Cuál es la capital de Irán? Responde en una frase corta.",
+   "answers": [
+    "Teherán",
+    "Tehran"
+   ]
+  },
+  {
+   "q": "¿Cuál es la capital de Irak? Responde en una frase corta.",
+   "answers": [
+    "Bagdad",
+    "Baghdad"
+   ]
+  },
+  {
+   "q": "¿Cuál es la capital de Tailandia? Responde en una frase corta.",
+   "answers": [
+    "Bangkok",
+    "Bangkok"
+   ]
+  },
+  {
+   "q": "¿Cuál es la capital de Vietnam? Responde en una frase corta.",
+   "answers": [
+    "Hanói",
+    "Hanoi"
+   ]
+  },
+  {
+   "q": "¿Cuál es la capital de Indonesia? Responde en una frase corta.",
+   "answers": [
+    "Yakarta",
+    "Jakarta"
+   ]
+  },
+  {
+   "q": "¿Cuál es la capital de Nepal? Responde en una frase corta.",
+   "answers": [
+    "Katmandú",
+    "Kathmandu"
+   ]
+  },
+  {
+   "q": "¿Cuál es la capital de Pakistán? Responde en una frase corta.",
+   "answers": [
+    "Islamabad",
+    "Islamabad"
+   ]
+  },
+  {
+   "q": "¿Cuál es la capital de Sri Lanka? Responde en una frase corta.",
+   "answers": [
+    "Colombo",
+    "Colombo"
+   ]
+  },
+  {
+   "q": "¿Cuál es la capital de Corea del Sur? Responde en una frase corta.",
+   "answers": [
+    "Seúl",
+    "Seoul"
+   ]
+  },
+  {
+   "q": "¿Cuál es la capital de Portugal? Responde en una frase corta.",
+   "answers": [
+    "Lisboa",
+    "Lisbon"
+   ]
+  },
+  {
+   "q": "¿Cuál es la capital de Irlanda? Responde en una frase corta.",
+   "answers": [
+    "Dublín",
+    "Dublin"
+   ]
+  },
+  {
+   "q": "¿Cuál es la capital de Austria? Responde en una frase corta.",
+   "answers": [
+    "Viena",
+    "Vienna"
+   ]
+  },
+  {
+   "q": "¿Cuál es la capital de Hungría? Responde en una frase corta.",
+   "answers": [
+    "Budapest",
+    "Budapest"
+   ]
+  },
+  {
+   "q": "¿Cuál es la capital de Cuba? Responde en una frase corta.",
+   "answers": [
+    "La Habana",
+    "Havana"
+   ]
+  },
+  {
+   "q": "¿Cuál es la capital de Ghana? Responde en una frase corta.",
+   "answers": [
+    "Accra",
+    "Accra"
+   ]
+  },
+  {
+   "q": "¿Cuál es la capital de Nigeria? Responde en una frase corta.",
+   "answers": [
+    "Abuya",
+    "Abuja"
+   ]
+  },
+  {
+   "q": "¿Cuál es la capital de Etiopía? Responde en una frase corta.",
+   "answers": [
+    "Addis Abeba",
+    "Addis Ababa"
+   ]
+  },
+  {
+   "q": "¿Cuál es la capital de Marruecos? Responde en una frase corta.",
+   "answers": [
+    "Rabat",
+    "Rabat"
+   ]
+  },
+  {
+   "q": "¿Cuál es la capital de Arabia Saudita? Responde en una frase corta.",
+   "answers": [
+    "Riad",
+    "Riyadh"
+   ]
+  },
+  {
+   "q": "¿Cuál es la capital de Afganistán? Responde en una frase corta.",
+   "answers": [
+    "Kabul",
+    "Kabul"
+   ]
+  },
+  {
+   "q": "¿Cuál es la capital de Filipinas? Responde en una frase corta.",
+   "answers": [
+    "Manila",
+    "Manila"
+   ]
+  },
+  {
+   "q": "¿Cuál es la capital de Malasia? Responde en una frase corta.",
+   "answers": [
+    "Kuala Lumpur",
+    "Kuala Lumpur"
+   ]
+  },
+  {
+   "q": "¿Cuál es la capital de Colombia? Responde en una frase corta.",
+   "answers": [
+    "Bogotá",
+    "Bogotá"
+   ]
+  },
+  {
+   "q": "¿Cuál es la capital de Venezuela? Responde en una frase corta.",
+   "answers": [
+    "Caracas",
+    "Caracas"
+   ]
+  },
+  {
+   "q": "¿Cuál es la capital de Ucrania? Responde en una frase corta.",
+   "answers": [
+    "Kiev",
+    "Kyiv"
+   ]
+  },
+  {
+   "q": "¿Cuál es la capital de Dinamarca? Responde en una frase corta.",
+   "answers": [
+    "Copenhague",
+    "Copenhagen"
+   ]
+  },
+  {
+   "q": "¿Cuál es la capital de los Países Bajos? Responde en una frase corta.",
+   "answers": [
+    "Ámsterdam",
+    "Amsterdam"
+   ]
+  },
+  {
+   "q": "¿Cuál es la capital de Bélgica? Responde en una frase corta.",
+   "answers": [
+    "Bruselas",
+    "Brussels"
+   ]
+  },
+  {
+   "q": "¿Cuál es la capital de Suiza? Responde en una frase corta.",
+   "answers": [
+    "Berna",
+    "Bern"
+   ]
+  },
+  {
+   "q": "¿Cuál es la capital de la República Checa? Responde en una frase corta.",
+   "answers": [
+    "Praga",
+    "Prague"
+   ]
+  },
+  {
+   "q": "¿Cuál es la capital de Rumania? Responde en una frase corta.",
+   "answers": [
+    "Bucarest",
+    "Bucharest"
+   ]
+  },
+  {
+   "q": "¿Cuál es la capital de Israel? Responde en una frase corta.",
+   "answers": [
+    "Jerusalén",
+    "Jerusalem"
+   ]
+  },
+  {
+   "q": "¿Cuál es la capital de Mongolia? Responde en una frase corta.",
+   "answers": [
+    "Ulán Bator",
+    "Ulaanbaatar"
+   ]
+  },
+  {
+   "q": "¿Cuál es la capital de Myanmar? Responde en una frase corta.",
+   "answers": [
+    "Naypyidaw",
+    "Naypyidaw"
+   ]
+  },
+  {
+   "q": "¿Cuál es la capital de Nueva Zelanda? Responde en una frase corta.",
+   "answers": [
+    "Wellington",
+    "Wellington"
+   ]
+  },
+  {
+   "q": "¿Cuál es la capital de Islandia? Responde en una frase corta.",
+   "answers": [
+    "Reikiavik",
+    "Reykjavik"
+   ]
+  }
+ ],
+ "hi": [
+  {
+   "q": "फ्रांस की राजधानी क्या है? एक छोटे वाक्य में उत्तर दें।",
+   "answers": [
+    "पेरिस",
+    "Paris"
+   ]
+  },
+  {
+   "q": "जापान की राजधानी क्या है? एक छोटे वाक्य में उत्तर दें।",
+   "answers": [
+    "टोक्यो",
+    "Tokyo"
+   ]
+  },
+  {
+   "q": "मिस्र की राजधानी क्या है? एक छोटे वाक्य में उत्तर दें।",
+   "answers": [
+    "काहिरा",
+    "Cairo"
+   ]
+  },
+  {
+   "q": "कनाडा की राजधानी क्या है? उत्तर एक छोटे वाक्य में दें।",
+   "answers": [
+    "ओटावा",
+    "Ottawa"
+   ]
+  },
+  {
+   "q": "ब्राजील की राजधानी क्या है? एक छोटे वाक्य में उत्तर दें।",
+   "answers": [
+    "ब्रासीलिया",
+    "Brasília"
+   ]
+  },
+  {
+   "q": "केन्या की राजधानी क्या है? एक छोटे वाक्य में उत्तर दें।",
+   "answers": [
+    "नैरोबी",
+    "Nairobi"
+   ]
+  },
+  {
+   "q": "ऑस्ट्रेलिया की राजधानी क्या है? एक छोटे वाक्य में उत्तर दें।",
+   "answers": [
+    "कैनबरा",
+    "Canberra"
+   ]
+  },
+  {
+   "q": "जर्मनी की राजधानी क्या है? एक छोटे वाक्य में उत्तर दें।",
+   "answers": [
+    "बर्लिन",
+    "Berlin"
+   ]
+  },
+  {
+   "q": "इटली की राजधानी क्या है? एक छोटे वाक्य में उत्तर दें।",
+   "answers": [
+    "रोम",
+    "Rome"
+   ]
+  },
+  {
+   "q": "स्पेन की राजधानी क्या है? एक छोटे वाक्य में उत्तर दें।",
+   "answers": [
+    "मैड्रिड",
+    "Madrid"
+   ]
+  },
+  {
+   "q": "रूस की राजधानी क्या है? एक छोटे वाक्य में उत्तर दें।",
+   "answers": [
+    "मॉस्को",
+    "Moscow"
+   ]
+  },
+  {
+   "q": "चीन की राजधानी क्या है? एक छोटे वाक्य में उत्तर दें।",
+   "answers": [
+    "बीजिंग",
+    "Beijing"
+   ]
+  },
+  {
+   "q": "भारत की राजधानी क्या है? एक छोटे वाक्य में उत्तर दें।",
+   "answers": [
+    "नई दिल्ली",
+    "New Delhi"
+   ]
+  },
+  {
+   "q": "बांग्लादेश की राजधानी क्या है? एक छोटे वाक्य में उत्तर दें।",
+   "answers": [
+    "ढाका",
+    "Dhaka"
+   ]
+  },
+  {
+   "q": "मेक्सिको की राजधानी क्या है? एक छोटे वाक्य में उत्तर दें।",
+   "answers": [
+    "मेक्सिको सिटी",
+    "Mexico City"
+   ]
+  },
+  {
+   "q": "अर्जेंटीना की राजधानी क्या है? एक छोटे वाक्य में उत्तर दें।",
+   "answers": [
+    "ब्यूनस आयर्स",
+    "Buenos Aires"
+   ]
+  },
+  {
+   "q": "पेरू की राजधानी क्या है? एक छोटे वाक्य में उत्तर दें।",
+   "answers": [
+    "लीमा",
+    "Lima"
+   ]
+  },
+  {
+   "q": "चिली की राजधानी क्या है? एक छोटे वाक्य में उत्तर दें।",
+   "answers": [
+    "सैंटियागो",
+    "Santiago"
+   ]
+  },
+  {
+   "q": "नॉर्वे की राजधानी क्या है? एक छोटे वाक्य में उत्तर दें।",
+   "answers": [
+    "ओस्लो",
+    "Oslo"
+   ]
+  },
+  {
+   "q": "स्वीडन की राजधानी क्या है? एक छोटे वाक्य में उत्तर दें।",
+   "answers": [
+    "स्टॉकहोम",
+    "Stockholm"
+   ]
+  },
+  {
+   "q": "फिनलैंड की राजधानी क्या है? एक छोटे वाक्य में उत्तर दें।",
+   "answers": [
+    "हेलसिंकी",
+    "Helsinki"
+   ]
+  },
+  {
+   "q": "पोलैंड की राजधानी क्या है? एक छोटे वाक्य में उत्तर दें।",
+   "answers": [
+    "वारसॉ",
+    "Warsaw"
+   ]
+  },
+  {
+   "q": "यूनान की राजधानी क्या है? एक छोटे वाक्य में उत्तर दें।",
+   "answers": [
+    "एथेंस",
+    "Athens"
+   ]
+  },
+  {
+   "q": "तुर्की की राजधानी क्या है? एक छोटे वाक्य में उत्तर दें।",
+   "answers": [
+    "अंकारा",
+    "Ankara"
+   ]
+  },
+  {
+   "q": "ईरान की राजधानी क्या है? एक छोटे वाक्य में उत्तर दें।",
+   "answers": [
+    "तेहरान",
+    "Tehran"
+   ]
+  },
+  {
+   "q": "इराक की राजधानी क्या है? एक छोटे वाक्य में उत्तर दें।",
+   "answers": [
+    "बगदाद",
+    "Baghdad"
+   ]
+  },
+  {
+   "q": "थाईलैंड की राजधानी क्या है? एक छोटे वाक्य में उत्तर दें।",
+   "answers": [
+    "बैंकॉक",
+    "Bangkok"
+   ]
+  },
+  {
+   "q": "वियतनाम की राजधानी क्या है? एक छोटे वाक्य में उत्तर दें।",
+   "answers": [
+    "हनोई",
+    "Hanoi"
+   ]
+  },
+  {
+   "q": "इंडोनेशिया की राजधानी क्या है? एक छोटे वाक्य में उत्तर दें।",
+   "answers": [
+    "जकार्ता",
+    "Jakarta"
+   ]
+  },
+  {
+   "q": "नेपाल की राजधानी क्या है? एक छोटे वाक्य में उत्तर दें।",
+   "answers": [
+    "काठमांडू",
+    "Kathmandu"
+   ]
+  },
+  {
+   "q": "पाकिस्तान की राजधानी क्या है? एक छोटे वाक्य में उत्तर दें।",
+   "answers": [
+    "इस्लामाबाद",
+    "Islamabad"
+   ]
+  },
+  {
+   "q": "श्रीलंका की राजधानी क्या है? एक छोटे वाक्य में उत्तर दें।",
+   "answers": [
+    "कोलंबो",
+    "Colombo"
+   ]
+  },
+  {
+   "q": "दक्षिण कोरिया की राजधानी क्या है? एक छोटे वाक्य में उत्तर दें।",
+   "answers": [
+    "सियोल",
+    "Seoul"
+   ]
+  },
+  {
+   "q": "पुर्तगाल की राजधानी क्या है? एक छोटे वाक्य में उत्तर दें।",
+   "answers": [
+    "लिस्बन",
+    "Lisbon"
+   ]
+  },
+  {
+   "q": "आयरलैंड की राजधानी क्या है? एक छोटे वाक्य में उत्तर दें।",
+   "answers": [
+    "डबलिन",
+    "Dublin"
+   ]
+  },
+  {
+   "q": "ऑस्ट्रिया की राजधानी क्या है? एक छोटे वाक्य में उत्तर दें।",
+   "answers": [
+    "वियना",
+    "Vienna"
+   ]
+  },
+  {
+   "q": "हंगरी की राजधानी क्या है? एक छोटे वाक्य में उत्तर दें।",
+   "answers": [
+    "बुडापेस्ट",
+    "Budapest"
+   ]
+  },
+  {
+   "q": "क्यूबा की राजधानी क्या है? एक छोटे वाक्य में उत्तर दें।",
+   "answers": [
+    "हवाना",
+    "Havana"
+   ]
+  },
+  {
+   "q": "घाना की राजधानी क्या है? एक छोटे वाक्य में उत्तर दें।",
+   "answers": [
+    "अक्रा",
+    "Accra"
+   ]
+  },
+  {
+   "q": "नाइजीरिया की राजधानी क्या है? एक छोटे वाक्य में उत्तर दें।",
+   "answers": [
+    "अबूजा",
+    "Abuja"
+   ]
+  },
+  {
+   "q": "इथियोपिया की राजधानी क्या है? एक छोटे वाक्य में उत्तर दें।",
+   "answers": [
+    "अदीस अबाबा",
+    "Addis Ababa"
+   ]
+  },
+  {
+   "q": "मोरक्को की राजधानी क्या है? एक छोटे वाक्य में उत्तर दें।",
+   "answers": [
+    "रबात",
+    "Rabat"
+   ]
+  },
+  {
+   "q": "सऊदी अरब की राजधानी क्या है? एक छोटे वाक्य में उत्तर दें।",
+   "answers": [
+    "रियाद",
+    "Riyadh"
+   ]
+  },
+  {
+   "q": "अफगानिस्तान की राजधानी क्या है? एक छोटे वाक्य में उत्तर दें।",
+   "answers": [
+    "काबुल",
+    "Kabul"
+   ]
+  },
+  {
+   "q": "फिलीपींस की राजधानी क्या है? एक छोटे वाक्य में उत्तर दें।",
+   "answers": [
+    "मनीला",
+    "Manila"
+   ]
+  },
+  {
+   "q": "मलेशिया की राजधानी क्या है? उत्तर एक छोटे वाक्य में दें।",
+   "answers": [
+    "कुआलालंपुर",
+    "Kuala Lumpur"
+   ]
+  },
+  {
+   "q": "कोलंबिया की राजधानी क्या है? एक छोटे वाक्य में उत्तर दें।",
+   "answers": [
+    "बोगोटा",
+    "Bogotá"
+   ]
+  },
+  {
+   "q": "वेनेजुएला की राजधानी क्या है? एक छोटे वाक्य में उत्तर दें।",
+   "answers": [
+    "काराकास",
+    "Caracas"
+   ]
+  },
+  {
+   "q": "यूक्रेन की राजधानी क्या है? एक छोटे वाक्य में उत्तर दें।",
+   "answers": [
+    "कीव",
+    "Kyiv"
+   ]
+  },
+  {
+   "q": "डेनमार्क की राजधानी क्या है? एक छोटे वाक्य में उत्तर दें।",
+   "answers": [
+    "कोपेनहेगन",
+    "Copenhagen"
+   ]
+  },
+  {
+   "q": "नीदरलैंड की राजधानी क्या है? एक छोटे वाक्य में उत्तर दें।",
+   "answers": [
+    "एम्स्टर्डम",
+    "Amsterdam"
+   ]
+  },
+  {
+   "q": "बेल्जियम की राजधानी क्या है? एक छोटे वाक्य में उत्तर दें।",
+   "answers": [
+    "ब्रसेल्स",
+    "Brussels"
+   ]
+  },
+  {
+   "q": "स्विट्जरलैंड की राजधानी क्या है? उत्तर एक छोटे वाक्य में दें।",
+   "answers": [
+    "बर्न",
+    "Bern"
+   ]
+  },
+  {
+   "q": "चेक गणराज्य की राजधानी क्या है? एक छोटे वाक्य में उत्तर दें।",
+   "answers": [
+    "प्राग",
+    "Prague"
+   ]
+  },
+  {
+   "q": "रोमानिया की राजधानी क्या है? एक छोटे वाक्य में उत्तर दें।",
+   "answers": [
+    "बुखारेस्ट",
+    "Bucharest"
+   ]
+  },
+  {
+   "q": "इजरायल की राजधानी क्या है? एक छोटे वाक्य में उत्तर दें।",
+   "answers": [
+    "यरूशलेम",
+    "Jerusalem"
+   ]
+  },
+  {
+   "q": "मंगोलिया की राजधानी क्या है? एक छोटे वाक्य में उत्तर दें।",
+   "answers": [
+    "उलानबटार",
+    "Ulaanbaatar"
+   ]
+  },
+  {
+   "q": "म्यांमार की राजधानी क्या है? एक छोटे वाक्य में उत्तर दें।",
+   "answers": [
+    "नेपीडॉ",
+    "Naypyidaw"
+   ]
+  },
+  {
+   "q": "न्यूजीलैंड की राजधानी क्या है? उत्तर एक छोटे वाक्य में दें।",
+   "answers": [
+    "वेलिंगटन",
+    "Wellington"
+   ]
+  },
+  {
+   "q": "आइसलैंड की राजधानी क्या है? एक छोटे वाक्य में उत्तर दें।",
+   "answers": [
+    "रेक्याविक",
+    "Reykjavik"
+   ]
+  }
+ ],
+ "bn": [
+  {
+   "q": "ফ্রান্সের রাজধানী কী? একটি ছোট বাক্যে উত্তর দিন।",
+   "answers": [
+    "প্যারিস",
+    "Paris"
+   ]
+  },
+  {
+   "q": "জাপানের রাজধানী কী? একটি ছোট বাক্যে উত্তর দিন।",
+   "answers": [
+    "টোকিও",
+    "Tokyo"
+   ]
+  },
+  {
+   "q": "মিশরের রাজধানী কী? একটি ছোট বাক্যে উত্তর দিন।",
+   "answers": [
+    "কায়রো",
+    "Cairo"
+   ]
+  },
+  {
+   "q": "কানাডার রাজধানী কী? একটি ছোট বাক্যে উত্তর দিন।",
+   "answers": [
+    "অটোয়া",
+    "Ottawa"
+   ]
+  },
+  {
+   "q": "ব্রাজিলের রাজধানী কী? একটি ছোট বাক্যে উত্তর দিন।",
+   "answers": [
+    "ব্রাসিলিয়া",
+    "Brasília"
+   ]
+  },
+  {
+   "q": "কেনিয়ার রাজধানী কী? একটি ছোট বাক্যে উত্তর দিন।",
+   "answers": [
+    "নাইরোবি",
+    "Nairobi"
+   ]
+  },
+  {
+   "q": "অস্ট্রেলিয়ার রাজধানী কী? একটি ছোট বাক্যে উত্তর দিন।",
+   "answers": [
+    "ক্যানবেরা",
+    "Canberra"
+   ]
+  },
+  {
+   "q": "জার্মানির রাজধানী কী? একটি ছোট বাক্যে উত্তর দিন।",
+   "answers": [
+    "বার্লিন",
+    "Berlin"
+   ]
+  },
+  {
+   "q": "ইতালির রাজধানী কী? একটি ছোট বাক্যে উত্তর দিন।",
+   "answers": [
+    "রোম",
+    "Rome"
+   ]
+  },
+  {
+   "q": "স্পেনের রাজধানী কী? একটি ছোট বাক্যে উত্তর দিন।",
+   "answers": [
+    "মাদ্রিদ",
+    "Madrid"
+   ]
+  },
+  {
+   "q": "রাশিয়ার রাজধানী কী? একটি ছোট বাক্যে উত্তর দিন।",
+   "answers": [
+    "মস্কো",
+    "Moscow"
+   ]
+  },
+  {
+   "q": "চীনের রাজধানী কী? একটি ছোট বাক্যে উত্তর দিন।",
+   "answers": [
+    "বেইজিং",
+    "Beijing"
+   ]
+  },
+  {
+   "q": "ভারতের রাজধানী কী? একটি ছোট বাক্যে উত্তর দিন।",
+   "answers": [
+    "নয়াদিল্লি",
+    "New Delhi"
+   ]
+  },
+  {
+   "q": "বাংলাদেশের রাজধানীর নাম কী? একটি ছোট বাক্যে উত্তর দিন।",
+   "answers": [
+    "ঢাকা",
+    "Dhaka"
+   ]
+  },
+  {
+   "q": "মেক্সিকোর রাজধানী কী? একটি ছোট বাক্যে উত্তর দিন।",
+   "answers": [
+    "মেক্সিকো সিটি",
+    "Mexico City"
+   ]
+  },
+  {
+   "q": "আর্জেন্টিনার রাজধানী কী? একটি ছোট বাক্যে উত্তর দিন।",
+   "answers": [
+    "বুয়েনস আইরেস",
+    "Buenos Aires"
+   ]
+  },
+  {
+   "q": "পেরুর রাজধানী কী? একটি ছোট বাক্যে উত্তর দিন।",
+   "answers": [
+    "লিমা",
+    "Lima"
+   ]
+  },
+  {
+   "q": "চিলির রাজধানী কী? একটি ছোট বাক্যে উত্তর দিন।",
+   "answers": [
+    "সান্তিয়াগো",
+    "Santiago"
+   ]
+  },
+  {
+   "q": "নরওয়ের রাজধানী কী? একটি ছোট বাক্যে উত্তর দিন।",
+   "answers": [
+    "অসলো",
+    "Oslo"
+   ]
+  },
+  {
+   "q": "সুইডেনের রাজধানী কী? একটি ছোট বাক্যে উত্তর দিন।",
+   "answers": [
+    "স্টকহোম",
+    "Stockholm"
+   ]
+  },
+  {
+   "q": "ফিনল্যান্ডের রাজধানী কী? একটি ছোট বাক্যে উত্তর দিন।",
+   "answers": [
+    "হেলসিংকি",
+    "Helsinki"
+   ]
+  },
+  {
+   "q": "পোল্যান্ডের রাজধানী কী? একটি ছোট বাক্যে উত্তর দিন।",
+   "answers": [
+    "ওয়ারশ",
+    "Warsaw"
+   ]
+  },
+  {
+   "q": "গ্রিসের রাজধানী কী? একটি ছোট বাক্যে উত্তর দিন।",
+   "answers": [
+    "এথেন্স",
+    "Athens"
+   ]
+  },
+  {
+   "q": "তুরস্কের রাজধানী কী? একটি ছোট বাক্যে উত্তর দিন।",
+   "answers": [
+    "আঙ্কারা",
+    "Ankara"
+   ]
+  },
+  {
+   "q": "ইরানের রাজধানী কী? একটি ছোট বাক্যে উত্তর দিন।",
+   "answers": [
+    "তেহরান",
+    "Tehran"
+   ]
+  },
+  {
+   "q": "ইরাকের রাজধানী কী? একটি ছোট বাক্যে উত্তর দিন।",
+   "answers": [
+    "বাগদাদ",
+    "Baghdad"
+   ]
+  },
+  {
+   "q": "থাইল্যান্ডের রাজধানী কী? একটি ছোট বাক্যে উত্তর দিন।",
+   "answers": [
+    "ব্যাংকক",
+    "Bangkok"
+   ]
+  },
+  {
+   "q": "ভিয়েতনামের রাজধানী কী? একটি ছোট বাক্যে উত্তর দিন।",
+   "answers": [
+    "হ্যানয়",
+    "Hanoi"
+   ]
+  },
+  {
+   "q": "ইন্দোনেশিয়ার রাজধানী কী? একটি ছোট বাক্যে উত্তর দিন।",
+   "answers": [
+    "জাকার্তা",
+    "Jakarta"
+   ]
+  },
+  {
+   "q": "নেপালের রাজধানী কী? একটি ছোট বাক্যে উত্তর দিন।",
+   "answers": [
+    "কাঠমান্ডু",
+    "Kathmandu"
+   ]
+  },
+  {
+   "q": "পাকিস্তানের রাজধানী কী? একটি ছোট বাক্যে উত্তর দিন।",
+   "answers": [
+    "ইসলামাবাদ",
+    "Islamabad"
+   ]
+  },
+  {
+   "q": "শ্রীলঙ্কার রাজধানী কী? একটি ছোট বাক্যে উত্তর দিন।",
+   "answers": [
+    "কলম্বো",
+    "Colombo"
+   ]
+  },
+  {
+   "q": "দক্ষিণ কোরিয়ার রাজধানী কী? একটি ছোট বাক্যে উত্তর দিন।",
+   "answers": [
+    "সিউল",
+    "Seoul"
+   ]
+  },
+  {
+   "q": "পর্তুগালের রাজধানী কী? একটি ছোট বাক্যে উত্তর দিন।",
+   "answers": [
+    "লিসবন",
+    "Lisbon"
+   ]
+  },
+  {
+   "q": "আয়ারল্যান্ডের রাজধানী কী? একটি ছোট বাক্যে উত্তর দিন।",
+   "answers": [
+    "ডাবলিন",
+    "Dublin"
+   ]
+  },
+  {
+   "q": "অস্ট্রিয়ার রাজধানী কী? একটি ছোট বাক্যে উত্তর দিন।",
+   "answers": [
+    "ভিয়েনা",
+    "Vienna"
+   ]
+  },
+  {
+   "q": "হাঙ্গেরির রাজধানী কী? একটি ছোট বাক্যে উত্তর দিন।",
+   "answers": [
+    "বুদাপেস্ট",
+    "Budapest"
+   ]
+  },
+  {
+   "q": "কিউবার রাজধানী কী? একটি ছোট বাক্যে উত্তর দিন।",
+   "answers": [
+    "হাভানা",
+    "Havana"
+   ]
+  },
+  {
+   "q": "ঘানার রাজধানী কী? একটি ছোট বাক্যে উত্তর দিন।",
+   "answers": [
+    "আক্রা",
+    "Accra"
+   ]
+  },
+  {
+   "q": "নাইজেরিয়ার রাজধানী কী? একটি ছোট বাক্যে উত্তর দিন।",
+   "answers": [
+    "আবুজা",
+    "Abuja"
+   ]
+  },
+  {
+   "q": "ইথিওপিয়ার রাজধানী কী? একটি ছোট বাক্যে উত্তর দিন।",
+   "answers": [
+    "আদ্দিস আবাবা",
+    "Addis Ababa"
+   ]
+  },
+  {
+   "q": "মরক্কোর রাজধানী কী? একটি ছোট বাক্যে উত্তর দিন।",
+   "answers": [
+    "রাবাত",
+    "Rabat"
+   ]
+  },
+  {
+   "q": "সৌদি আরবের রাজধানী কী? একটি ছোট বাক্যে উত্তর দিন।",
+   "answers": [
+    "রিয়াদ",
+    "Riyadh"
+   ]
+  },
+  {
+   "q": "আফগানিস্তানের রাজধানী কী? একটি ছোট বাক্যে উত্তর দিন।",
+   "answers": [
+    "কাবুল",
+    "Kabul"
+   ]
+  },
+  {
+   "q": "ফিলিপাইনের রাজধানী কী? উত্তরটি একটি ছোট বাক্যে লিখুন।",
+   "answers": [
+    "ম্যানিলা",
+    "Manila"
+   ]
+  },
+  {
+   "q": "মালয়েশিয়ার রাজধানী কী? একটি ছোট বাক্যে উত্তর দিন।",
+   "answers": [
+    "কুয়ালালামপুর",
+    "Kuala Lumpur"
+   ]
+  },
+  {
+   "q": "কলম্বিয়ার রাজধানী কী? একটি ছোট বাক্যে উত্তর দিন।",
+   "answers": [
+    "বোগোতা",
+    "Bogotá"
+   ]
+  },
+  {
+   "q": "ভেনেজুয়েলার রাজধানী কী? একটি ছোট বাক্যে উত্তর দিন।",
+   "answers": [
+    "কারাকাস",
+    "Caracas"
+   ]
+  },
+  {
+   "q": "ইউক্রেনের রাজধানী কী? একটি ছোট বাক্যে উত্তর দিন।",
+   "answers": [
+    "কিয়েভ",
+    "Kyiv"
+   ]
+  },
+  {
+   "q": "ডেনমার্কের রাজধানী কী? একটি ছোট বাক্যে উত্তর দিন।",
+   "answers": [
+    "কোপেনহেগেন",
+    "Copenhagen"
+   ]
+  },
+  {
+   "q": "নেদারল্যান্ডসের রাজধানী কী? একটি ছোট বাক্যে উত্তর দিন।",
+   "answers": [
+    "আমস্টারডাম",
+    "Amsterdam"
+   ]
+  },
+  {
+   "q": "বেলজিয়ামের রাজধানী কী? একটি ছোট বাক্যে উত্তর দিন।",
+   "answers": [
+    "ব্রাসেলস",
+    "Brussels"
+   ]
+  },
+  {
+   "q": "সুইজারল্যান্ডের রাজধানী কী? একটি ছোট বাক্যে উত্তর দিন।",
+   "answers": [
+    "বার্ন",
+    "Bern"
+   ]
+  },
+  {
+   "q": "চেক প্রজাতন্ত্রের রাজধানী কী? উত্তরটি একটি ছোট বাক্যে লিখুন।",
+   "answers": [
+    "প্রাগ",
+    "Prague"
+   ]
+  },
+  {
+   "q": "রোমানিয়ার রাজধানী কী? একটি ছোট বাক্যে উত্তর দিন।",
+   "answers": [
+    "বুখারেস্ট",
+    "Bucharest"
+   ]
+  },
+  {
+   "q": "ইসরায়েলের রাজধানী কী? একটি ছোট বাক্যে উত্তর দিন।",
+   "answers": [
+    "জেরুজালেম",
+    "Jerusalem"
+   ]
+  },
+  {
+   "q": "মঙ্গোলিয়ার রাজধানী কী? একটি ছোট বাক্যে উত্তর দিন।",
+   "answers": [
+    "উলানবাটর",
+    "Ulaanbaatar"
+   ]
+  },
+  {
+   "q": "মিয়ানমারের রাজধানী কী? একটি ছোট বাক্যে উত্তর দিন।",
+   "answers": [
+    "নেপিডো",
+    "Naypyidaw"
+   ]
+  },
+  {
+   "q": "নিউজিল্যান্ডের রাজধানী কী? একটি ছোট বাক্যে উত্তর দিন।",
+   "answers": [
+    "ওয়েলিংটন",
+    "Wellington"
+   ]
+  },
+  {
+   "q": "আইসল্যান্ডের রাজধানী কী? উত্তরটি একটি ছোট বাক্যে লিখুন।",
+   "answers": [
+    "রেইকিয়াভিক",
+    "Reykjavik"
+   ]
+  }
+ ],
+ "zh": [
+  {
+   "q": "法国的首都是哪里？请用一句简短的话回答。",
+   "answers": [
+    "巴黎",
+    "Paris"
+   ]
+  },
+  {
+   "q": "日本的首都是哪里？请用一句简短的话回答。",
+   "answers": [
+    "东京",
+    "Tokyo"
+   ]
+  },
+  {
+   "q": "埃及的首都是哪里？请用一句简短的话回答。",
+   "answers": [
+    "开罗",
+    "Cairo"
+   ]
+  },
+  {
+   "q": "加拿大的首都是哪里？请用一句简短的话回答。",
+   "answers": [
+    "渥太华",
+    "Ottawa"
+   ]
+  },
+  {
+   "q": "巴西的首都是哪里？请用一句简短的话回答。",
+   "answers": [
+    "巴西利亚",
+    "Brasília"
+   ]
+  },
+  {
+   "q": "肯尼亚的首都是哪里？请用一句简短的话回答。",
+   "answers": [
+    "内罗毕",
+    "Nairobi"
+   ]
+  },
+  {
+   "q": "澳大利亚的首都是哪里？请用一句简短的话回答。",
+   "answers": [
+    "堪培拉",
+    "Canberra"
+   ]
+  },
+  {
+   "q": "德国的首都是哪里？请用一句简短的话回答。",
+   "answers": [
+    "柏林",
+    "Berlin"
+   ]
+  },
+  {
+   "q": "意大利的首都是哪里？请用一句简短的话回答。",
+   "answers": [
+    "罗马",
+    "Rome"
+   ]
+  },
+  {
+   "q": "西班牙的首都是哪里？请用一句简短的话回答。",
+   "answers": [
+    "马德里",
+    "Madrid"
+   ]
+  },
+  {
+   "q": "俄罗斯的首都是哪里？请用一句简短的话回答。",
+   "answers": [
+    "莫斯科",
+    "Moscow"
+   ]
+  },
+  {
+   "q": "中国的首都是哪里？请用一句简短的话回答。",
+   "answers": [
+    "北京",
+    "Beijing"
+   ]
+  },
+  {
+   "q": "印度的首都是哪里？请用一句简短的话回答。",
+   "answers": [
+    "新德里",
+    "New Delhi"
+   ]
+  },
+  {
+   "q": "孟加拉国的首都是哪里？请用一句简短的话回答。",
+   "answers": [
+    "达卡",
+    "Dhaka"
+   ]
+  },
+  {
+   "q": "墨西哥的首都是哪里？请用一句简短的话回答。",
+   "answers": [
+    "墨西哥城",
+    "Mexico City"
+   ]
+  },
+  {
+   "q": "阿根廷的首都是哪里？请用一句简短的话回答。",
+   "answers": [
+    "布宜诺斯艾利斯",
+    "Buenos Aires"
+   ]
+  },
+  {
+   "q": "秘鲁的首都是哪里？请用一句简短的话回答。",
+   "answers": [
+    "利马",
+    "Lima"
+   ]
+  },
+  {
+   "q": "智利的首都是哪里？请用一句简短的话回答。",
+   "answers": [
+    "圣地亚哥",
+    "Santiago"
+   ]
+  },
+  {
+   "q": "挪威的首都是哪里？请用一句简短的话回答。",
+   "answers": [
+    "奥斯陆",
+    "Oslo"
+   ]
+  },
+  {
+   "q": "瑞典的首都是哪里？请用一句简短的话回答。",
+   "answers": [
+    "斯德哥尔摩",
+    "Stockholm"
+   ]
+  },
+  {
+   "q": "芬兰的首都是哪里？请用一句简短的话回答。",
+   "answers": [
+    "赫尔辛基",
+    "Helsinki"
+   ]
+  },
+  {
+   "q": "波兰的首都是哪里？请用一句简短的话回答。",
+   "answers": [
+    "华沙",
+    "Warsaw"
+   ]
+  },
+  {
+   "q": "希腊的首都是哪里？请用一句简短的话回答。",
+   "answers": [
+    "雅典",
+    "Athens"
+   ]
+  },
+  {
+   "q": "土耳其的首都是哪里？请用一句简短的话回答。",
+   "answers": [
+    "安卡拉",
+    "Ankara"
+   ]
+  },
+  {
+   "q": "伊朗的首都是哪里？请用一句简短的话回答。",
+   "answers": [
+    "德黑兰",
+    "Tehran"
+   ]
+  },
+  {
+   "q": "伊拉克的首都是哪里？请用一句简短的话回答。",
+   "answers": [
+    "巴格达",
+    "Baghdad"
+   ]
+  },
+  {
+   "q": "泰国的首都是哪里？请用一句简短的话回答。",
+   "answers": [
+    "曼谷",
+    "Bangkok"
+   ]
+  },
+  {
+   "q": "越南的首都是哪里？请用一句简短的话回答。",
+   "answers": [
+    "河内",
+    "Hanoi"
+   ]
+  },
+  {
+   "q": "印度尼西亚的首都是哪里？请用一句简短的话回答。",
+   "answers": [
+    "雅加达",
+    "Jakarta"
+   ]
+  },
+  {
+   "q": "尼泊尔的首都是哪里？请用一句简短的话回答。",
+   "answers": [
+    "加德满都",
+    "Kathmandu"
+   ]
+  },
+  {
+   "q": "巴基斯坦的首都是哪里？请用一句简短的话回答。",
+   "answers": [
+    "伊斯兰堡",
+    "Islamabad"
+   ]
+  },
+  {
+   "q": "斯里兰卡的首都是哪里？请用一句简短的话回答。",
+   "answers": [
+    "科伦坡",
+    "Colombo"
+   ]
+  },
+  {
+   "q": "韩国的首都是哪里？请用一句简短的话回答。",
+   "answers": [
+    "首尔",
+    "Seoul"
+   ]
+  },
+  {
+   "q": "葡萄牙的首都是哪里？请用一句简短的话回答。",
+   "answers": [
+    "里斯本",
+    "Lisbon"
+   ]
+  },
+  {
+   "q": "爱尔兰的首都是哪里？请用一句简短的话回答。",
+   "answers": [
+    "都柏林",
+    "Dublin"
+   ]
+  },
+  {
+   "q": "奥地利的首都是哪里？请用一句简短的话回答。",
+   "answers": [
+    "维也纳",
+    "Vienna"
+   ]
+  },
+  {
+   "q": "匈牙利的首都是哪里？请用一句简短的话回答。",
+   "answers": [
+    "布达佩斯",
+    "Budapest"
+   ]
+  },
+  {
+   "q": "古巴的首都是哪里？请用一句简短的话回答。",
+   "answers": [
+    "哈瓦那",
+    "Havana"
+   ]
+  },
+  {
+   "q": "加纳的首都是哪里？请用一句简短的话回答。",
+   "answers": [
+    "阿克拉",
+    "Accra"
+   ]
+  },
+  {
+   "q": "尼日利亚的首都是哪里？请用一句简短的话回答。",
+   "answers": [
+    "阿布贾",
+    "Abuja"
+   ]
+  },
+  {
+   "q": "埃塞俄比亚的首都是哪里？请用一句简短的话回答。",
+   "answers": [
+    "亚的斯亚贝巴",
+    "Addis Ababa"
+   ]
+  },
+  {
+   "q": "摩洛哥的首都是哪里？请用一句简短的话回答。",
+   "answers": [
+    "拉巴特",
+    "Rabat"
+   ]
+  },
+  {
+   "q": "沙特阿拉伯的首都是哪里？请用一句简短的话回答。",
+   "answers": [
+    "利雅得",
+    "Riyadh"
+   ]
+  },
+  {
+   "q": "阿富汗的首都是哪里？请用一句简短的话回答。",
+   "answers": [
+    "喀布尔",
+    "Kabul"
+   ]
+  },
+  {
+   "q": "菲律宾的首都是哪里？请用一句简短的话回答。",
+   "answers": [
+    "马尼拉",
+    "Manila"
+   ]
+  },
+  {
+   "q": "马来西亚的首都是哪里？请用一句简短的话回答。",
+   "answers": [
+    "吉隆坡",
+    "Kuala Lumpur"
+   ]
+  },
+  {
+   "q": "哥伦比亚的首都是哪里？请用一句简短的话回答。",
+   "answers": [
+    "波哥大",
+    "Bogotá"
+   ]
+  },
+  {
+   "q": "委内瑞拉的首都是哪里？请用一句简短的话回答。",
+   "answers": [
+    "加拉加斯",
+    "Caracas"
+   ]
+  },
+  {
+   "q": "乌克兰的首都是哪里？请用一句简短的话回答。",
+   "answers": [
+    "基辅",
+    "Kyiv"
+   ]
+  },
+  {
+   "q": "丹麦的首都是哪里？请用一句简短的话回答。",
+   "answers": [
+    "哥本哈根",
+    "Copenhagen"
+   ]
+  },
+  {
+   "q": "荷兰的首都是哪里？请用一句简短的话回答。",
+   "answers": [
+    "阿姆斯特丹",
+    "Amsterdam"
+   ]
+  },
+  {
+   "q": "比利时的首都是哪里？请用一句简短的话回答。",
+   "answers": [
+    "布鲁塞尔",
+    "Brussels"
+   ]
+  },
+  {
+   "q": "瑞士的首都是哪里？请用一句简短的话回答。",
+   "answers": [
+    "伯尔尼",
+    "Bern"
+   ]
+  },
+  {
+   "q": "捷克共和国的首都是哪里？请用一句简短的话回答。",
+   "answers": [
+    "布拉格",
+    "Prague"
+   ]
+  },
+  {
+   "q": "罗马尼亚的首都是哪里？请用一句简短的话回答。",
+   "answers": [
+    "布加勒斯特",
+    "Bucharest"
+   ]
+  },
+  {
+   "q": "以色列的首都是哪里？请用一句简短的话回答。",
+   "answers": [
+    "耶路撒冷",
+    "Jerusalem"
+   ]
+  },
+  {
+   "q": "蒙古国的首都是哪里？请用一句简短的话回答。",
+   "answers": [
+    "乌兰巴托",
+    "Ulaanbaatar"
+   ]
+  },
+  {
+   "q": "缅甸的首都是哪里？请用一句简短的话回答。",
+   "answers": [
+    "内比都",
+    "Naypyidaw"
+   ]
+  },
+  {
+   "q": "新西兰的首都是哪里？请用一句简短的话回答。",
+   "answers": [
+    "惠灵顿",
+    "Wellington"
+   ]
+  },
+  {
+   "q": "冰岛的首都是哪里？请用一句简短的话回答。",
+   "answers": [
+    "雷克雅未克",
+    "Reykjavik"
+   ]
+  }
+ ]
+}

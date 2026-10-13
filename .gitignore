@@ -1,0 +1,22 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.env
+results/
+ft
+data/external/
+data/flores200_dataset/
+.pytest_cache/
+# corpora and rating data are released separately (only data/stories_sample/ is in the repo)
+data/stories/
+data/stories_haiku/
+data/stories_diary/
+data/human_eval/
+data/human_check/
+data/story_gen/tasks*.jsonl
+data/story_gen/neutral_stories_bn.jsonl
+data/story_gen/pilot_lowres.jsonl
+data/story_gen/batch_runs/
+data/xl_tasks/*_state.json
+figures/
